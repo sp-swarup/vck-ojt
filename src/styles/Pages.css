@@ -1,0 +1,274 @@
+
+.body{
+  min-height: 200evh;
+  width: 100%;
+  margin-right: 0;
+  background-color: aqua;
+  position: fixed;
+
+  
+}
+.innerbd
+{height: 500px;
+ width: 60%;
+  margin:8% 20% 8%;
+  background-color: aliceblue;
+  border-radius: 5px;
+  overflow-y: auto;
+  margin-bottom: 100px;
+  margin-top: 50px;
+}
+#hm1 {
+  width: 850px;     
+  height: 400px;    
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../../public/images/vck2.jpeg');
+
+  background-size: 100% 100%;     
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 5px 0 0 5px;
+  object-fit:fill;
+  margin-top: 20px;
+    margin-left: 25px;
+    margin-right: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: linear-gradiant rgba(0, 0, 0, 0.5);
+}
+
+.but1
+{ align-items: center;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    background-color: green;
+    justify-content: center;
+    margin-left: 40%;
+
+}
+.head1
+{
+  text-align: center;
+  color: blue;
+  font-size: 40px;
+}
+table, th, td, tr
+{
+  border: 1px solid;
+  border-collapse: collapse;
+  padding: 15px;
+  text-align: left;
+}
+tr:nth-child(odd){background-color:lightblue;}
+.p1
+{
+  text-align: center;
+}
+.hm2
+{
+  font-size: 25px;
+  color: white;
+  text-align: center;
+}
+
+.container{
+  width: 100%;
+}
+.hm3{
+  padding: 20px 15px 0 40px;
+  font-size: 21px;
+}
+.but2
+{ align-items: center;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    background-color: green;
+    justify-content: center;
+    margin-left: 40%;
+    margin-bottom: 60%;
+    margin-top: 100px;
+    
+}
+.hm{
+  text-align: center;
+  font-size: 50px;
+  color: white;
+  padding-top: 150px;
+}
+.v1{
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+video{
+  width: 100%;
+  display: block;
+}
+/*responsive code*/
+@media (max-width: 768px) {
+
+  .innerbd {
+    width: 90%;
+    margin: 20px auto;
+    padding: 10px;
+    overflow-y: auto;
+  }
+
+  #hm1 {
+    width: 100%;
+    height: 250px;
+    margin: 10px 0;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .but1, .but2 {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+
+  .head1, .hm {
+    font-size: 28px;
+    padding-top: 60px;
+  }
+
+  .hm2, .hm3 {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  table, th, td {
+    font-size: 14px;
+    padding: 8px;
+    word-wrap: break-word;
+  }
+
+  
+  video, .v1 {
+    width: 100%;
+    height: auto;
+  }
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hm2,.but2{
+    margin-top: -1px;
+  }
+}
+@media (max-width: 480px) {
+
+  .innerbd {
+    width: 95%;
+    height: 500px;
+    margin: 15px auto;
+    padding: 10px;
+    overflow-y: auto;
+  }
+
+  #hm1 {
+    width: 100%;
+    height: 180px;
+    margin: 10px 0;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .head1, .hm {
+    font-size: 22px;
+    padding-top: 40px;
+  }
+
+  .hm2, .hm3 {
+    font-size: 14px;
+    padding: 5px;
+  }
+
+  .but1, .but2 {
+    display: block;
+    width: 80%;
+    margin: 15px auto;
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  table, th, td {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  video, .v1 {
+    width: 100%;
+    height: auto;
+  }
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  body {
+    padding: 0;
+    margin: 0;
+  }
+  .hm,.hm2,.but2{
+    margin-top: -100px;
+  }
+  .hm{
+    font-size: 10px;
+  }
+}
+@media (max-width: 1440px) {
+  .body{
+    height: 1000%;
+  }
+  .innerbd {
+    width: 70%;
+    margin: 6% auto;
+    overflow-y: auto;
+  }
+
+  #hm1 {
+    width: 100%;
+    height: 380px;
+    background-size: cover;
+    background-position: center;
+    margin: 20px 0;
+  }
+
+  .head1 {
+    font-size: 36px;
+  }
+
+  .hm {
+    font-size: 42px;
+    padding-top: 120px;
+  }
+
+  .hm2, .hm3 {
+    font-size: 20px;
+  }
+
+  .but1, .but2 {
+    font-size: 18px;
+    padding: 10px 15px;
+    margin: 20px auto;
+    display: block;
+    width: 200px;
+    text-align: center;
+  }
+
+  table, th, td {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  video, .v1 {
+    max-width: 100%;
+    height: auto;
+  }
+}
